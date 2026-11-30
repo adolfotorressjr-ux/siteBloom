@@ -125,7 +125,7 @@ export const projects: Project[] = [
     industry: "Concept · Custom crates & pallets",
     summary: "A design concept for a crate and pallet manufacturer. Not a client site.",
     color: "orange",
-    cover: { src: "/images/ccptx-pallets.webp", alt: "Stacked wooden pallets from the CCPTX concept", width: 1920, height: 1080 },
+    cover: { src: "/work/ccptx/home-desktop.webp", alt: "The CCPTX concept homepage: a forklift operator in front of stacked pallets", width: 1440, height: 900 },
     caseStudy: {
       headline: "Built strong. Presented stronger.",
       about: "A design concept for a crate and pallet manufacturer.",
