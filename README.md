@@ -39,7 +39,7 @@ In `data/work.ts`, replace `quote: null` on Rodriguez Plastics with
 
 ## Routes
 
-`/`, `/work/rodriguez-plastics`, `/work/ccptx`, `/work/accent-landscape`, `/start`, `/sitemap.xml`, `/robots.txt`, `/opengraph-image.png`. Unknown URLs get the branded 404.
+`/`, `/work/rodriguez-plastics`, `/work/ccptx`, `/start`, `/sitemap.xml`, `/robots.txt`, `/opengraph-image.png`. Unknown URLs get the branded 404.
 
 ## Brand rules (built into `globals.css`)
 

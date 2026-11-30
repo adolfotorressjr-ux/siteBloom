@@ -153,39 +153,6 @@ export const projects: Project[] = [
       quote: null,
     },
   },
-  {
-    slug: "accent-landscape",
-    name: "Accent Landscape",
-    status: "concept",
-    industry: "Concept · Landscaping",
-    summary: "A design concept for a landscaping company. Not a client site.",
-    color: "gold",
-    caseStudy: {
-      headline: "A better first impression. Naturally.",
-      about: "A design concept for a landscape services company.",
-      intro: "A design concept for a landscape services company. This is a design study, not a client project.",
-      facts: [
-        { label: "Type", value: "Design concept" },
-        { label: "Industry", value: "Landscape services" },
-        { label: "Focus", value: "Service structure, mobile" },
-      ],
-      problem: {
-        title: "The challenge",
-        body: [
-          "Good outdoor work needs a place online where its attention to detail can be seen and understood.",
-        ],
-      },
-      built: {
-        title: "The direction",
-        items: [
-          { title: "Lead with open space", body: "Warm, natural tones that let the work be the focus." },
-          { title: "Services connected to next steps", body: "Each service leads straight to asking for an estimate." },
-          { title: "An inviting mobile experience", body: "Easy to browse from the yard, on a phone." },
-        ],
-      },
-      quote: null,
-    },
-  },
 ];
 
 export const featuredProject = projects.find((p) => p.featured)!;
